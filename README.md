@@ -1,2 +1,0 @@
-# Fullstack
-Sla, só fiz
